@@ -1,0 +1,340 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAMVACCELECTRONICS-shop page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body { font-family: 'Montserrat', sans-serif; }
+    .product-card{
+      background-color: white; 
+      border-radius: 6px; 
+      position:relative;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .product-card:hover { transform: translateY(-5px); }
+    .add-to-cart{ 
+      margin-top: 1rem;
+      background-color: rgb(159, 208, 253);
+      padding: 0.5rem 1rem; 
+      border-radius: 6px;
+      transition: 0.3s ease-out;
+    }
+    .add-to-cart:hover { background-color: black; color:white; }
+    .wishlist-btn{ color:black; margin-left:auto; }
+    .wishlist-btn:hover{ color:red; transition: 0.3s ease-out; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="bg-blue-100">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-20">
+      <button id="mobileMenuBtn" class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+      <div class="flex-shrink-0">
+        <a href="#"><img src="img/ChatGPT Image Aug 27, 2025, 02_56_39 AM.png" class="h-12"></a>
+      </div>
+      <nav id="mainNav" class="hidden lg:block">
+        <ul class="flex space-x-6 font-medium">
+          <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+          <li class="relative group">
+            <a href="#" class="flex items-center hover:text-blue-600">Products <i class="fas fa-chevron-down ml-1 text-sm"></i></a>
+            <ul class="absolute hidden group-hover:block bg-white shadow-md rounded mt-2 w-48 z-10">
+              <li><a href="AC.html" class="block px-4 py-2 hover:bg-gray-100">Air Conditioners</a></li>
+              <li><a href="television.html" class="block px-4 py-2 hover:bg-gray-100">Television</a></li>
+              <li><a href="gascooker.html" class="block px-4 py-2 hover:bg-gray-100">Gas Cooker</a></li>
+              <li><a href="Refrigerator.html" class="block px-4 py-2 hover:bg-gray-100">Refrigerators</a></li>
+              <li><a href="washinmachine.html" class="block px-4 py-2 hover:bg-gray-100">Washing Machines</a></li>
+              <li><a href="kitchenappliance.html" class="block px-4 py-2 hover:bg-gray-100">Kitchen Appliances</a></li>
+            </ul>
+          </li>
+          <li><a href="shop.html" class="text-blue-600">Shop</a></li>
+          <li><a href="contactus.html" class="hover:text-blue-600">Contact Us</a></li>
+          <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center space-x-4">
+        <div class="relative">
+          <input type="text" placeholder="Search..." class="border rounded-full pl-4 pr-10 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-48">
+          <button class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-500"><i class="fas fa-search"></i></button>
+        </div>
+        <a href="#" class="text-xl"><i class="far fa-user"></i></a>
+        <a href="#" class="text-xl"><i class="far fa-heart"></i></a>
+        <a href="#" class="text-xl"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+     <div id="mobileNav" class="hidden lg:hidden bg-blue-100 text-black">
+      <ul class="flex flex-col space-y-4 p-6 font-medium">
+        <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+        <li><a href="AC.html" class="hover:text-blue-600">Air Conditioners</a></li>
+        <li><a href="television.html" class="hover:text-blue-600">Television</a></li>
+        <li><a href="gascooker.html" class="hover:text-blue-600">Gas Cooker</a></li>
+        <li><a href="Refrigerator.html" class="hover:text-blue-600">Refrigerators</a></li>
+        <li><a href="washinmachine.html" class="hover:text-blue-600">Washing Machines</a></li>
+        <li><a href="kitchenappliance.html" class="hover:text-blue-600">Kitchen Appliances</a></li>
+        <li><a href="shop.html" class="text-blue-600">Shop</a></li>
+        <li><a href="contactus.html" class="hover:text-blue-600">Contact Us</a></li>
+        <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="bg-blue-100">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center px-6 py-16">
+      <div class="w-full md:w-2/5 text-center md:text-left py-12">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-blue-900">Exclusive Deals Available</h1>
+        <p class="mt-4 text-lg text-gray-700">Upgrade the lifestyle.</p>
+        <button class="mt-6 bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg shadow">Shop Now</button>
+      </div>
+      <div class="w-full md:w-3/5 mt-8 md:mt-0 flex justify-center">
+        <img src="img copy/—Pngtree—sale tag highlighting promotions and_20036418.png" alt="Hero" class="w-full h-auto max-h-[70vh] object-contain">
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-4 gap-8">
+    <!-- Sidebar -->
+    <aside class="bg-white shadow p-6 rounded-lg lg:h-auto">
+      <h2 class="text-xl font-bold mb-4">Filters</h2>
+      <div class="mb-6">
+        <h3 class="font-semibold mb-2">Categories</h3>
+        <div class="space-y-2 text-sm">
+          <label class="block"><input type="radio" name="category" value="all" checked> All</label>
+          <label class="block"><input type="radio" name="category" value="Air Conditioners"> Air Conditioners</label>
+          <label class="block"><input type="radio" name="category" value="Refrigerators"> Refrigerators</label>
+          <label class="block"><input type="radio" name="category" value="Televisions"> Televisions</label>
+          <label class="block"><input type="radio" name="category" value="Gas Cookers"> Gas Cookers</label>
+          <label class="block"><input type="radio" name="category" value="Washing Machines"> Washing Machines</label>
+          <label class="block"><input type="radio" name="category" value="Kitchen Appliances"> Kitchen Appliances</label>
+        </div>
+      </div>
+      <div class="mb-6">
+        <h3 class="font-semibold mb-2">Brands</h3>
+        <div class="space-y-2 text-sm">
+          <label class="block"><input type="checkbox" value="Midea" class="brand"> Midea</label>
+          <label class="block"><input type="checkbox" value="Bruhm" class="brand"> Bruhm</label>
+          <label class="block"><input type="checkbox" value="Panasonic" class="brand"> Panasonic</label>
+          <label class="block"><input type="checkbox" value="Kenstar" class="brand"> Kenstar</label>
+          <label class="block"><input type="checkbox" value="Genstar" class="brand"> Genstar</label>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-2">Price Range</h3>
+        <input type="range" min="150000" max="1500000" value="1500000" id="priceRange" class="w-full">
+        <p class="text-sm mt-2">Max Price: <span id="priceValue">₦1,500,000</span></p>
+      </div>
+    </aside>
+
+    <!-- Products -->
+    <section class="lg:col-span-3">
+      <h2 class="text-2xl font-bold mb-6">Products</h2>
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"></div>
+      <div id="pagination" class="flex flex-wrap gap-2 mt-6 text-blue-300"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 mt-10">
+    <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-5 gap-8">
+      <div>
+        <h3 class="font-bold text-white mb-3">Products</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Air Conditioners</a></li>
+          <li><a href="#">Refrigerators</a></li>
+          <li><a href="#">Washing Machines</a></li>
+          <li><a href="#">Kitchen Appliances</a></li>
+          <li><a href="#">Small Appliances</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Brands</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Panasonic</a></li>
+          <li><a href="#">Midea</a></li>
+          <li><a href="#">Bruhm</a></li>
+          <li><a href="#">Kenstar</a></li>
+          <li><a href="#">Genstar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Support</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Product Registration</a></li>
+          <li><a href="#">Warranty Information</a></li>
+          <li><a href="#">User Manuals</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">About Us</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Our Company</a></li>
+          <li><a href="#">Innovation</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Newsroom</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Connect With Us</h3>
+        <p class="text-sm mb-3">Follow us on social media for updates.</p>
+        <div class="flex space-x-4 text-xl">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="bg-gray-800 py-4 text-center text-sm">
+      <p>&copy; 2025 JAMVACCELECTRONICS. All Rights Reserved. | 
+        <a href="#" class="hover:underline">Privacy Policy</a> | 
+        <a href="#" class="hover:underline">Terms of Use</a> | 
+        <a href="#" class="hover:underline">Cookie Policy</a>
+      </p>
+    </div>
+  </footer>
+
+    <script>
+        const allProducts = [
+      {name:"Midea Inverter AC", category:"Air Conditioners", brand:"Midea", price:509000.00, img:"img/gascooker.jfif"},
+      {name:"Panasonic Refrigerator", category:"Refrigerators", brand:"Panasonic", price:8990000.00, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Smart TV", category:"Televisions", brand:"Bruhm", price:150000, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Gas Cooker", category:"Gas Cookers", brand:"Kenstar", price:2490000, img:"https://via.placeholder.com/250x200"},
+      {name:"Genstar Washing Machine", category:"Washing Machines", brand:"Genstar", price:6490000, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Microwave", category:"Kitchen Appliances", brand:"Midea", price:1290000, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Chest Freezer", category:"Refrigerators", brand:"Bruhm", price:4990000, img:"https://via.placeholder.com/250x200"},
+      {name:"Panasonic Smart TV", category:"Televisions", brand:"Panasonic", price:799000, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Blender", category:"Kitchen Appliances", brand:"Kenstar", price:890000, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Split AC", category:"Air Conditioners", brand:"Midea", price:699000, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Inverter AC", category:"Air Conditioners", brand:"Midea", price:509000, img:"img/gascooker.jfif"},
+      {name:"Panasonic Refrigerator", category:"Refrigerators", brand:"Panasonic", price:899000, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Smart TV", category:"Televisions", brand:"Bruhm", price:599000, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Gas Cooker", category:"Gas Cookers", brand:"Kenstar", price:249, img:"https://via.placeholder.com/250x200"},
+      {name:"Genstar Washing Machine", category:"Washing Machines", brand:"Genstar", price:649, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Microwave", category:"Kitchen Appliances", brand:"Midea", price:129, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Chest Freezer", category:"Refrigerators", brand:"Bruhm", price:499, img:"https://via.placeholder.com/250x200"},
+      {name:"Panasonic Smart TV", category:"Televisions", brand:"Panasonic", price:799, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Blender", category:"Kitchen Appliances", brand:"Kenstar", price:89, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Split AC", category:"Air Conditioners", brand:"Midea", price:699, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Inverter AC", category:"Air Conditioners", brand:"Midea", price:509, img:"img/gascooker.jfif"},
+      {name:"Panasonic Refrigerator", category:"Refrigerators", brand:"Panasonic", price:899, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Smart TV", category:"Televisions", brand:"Bruhm", price:599, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Gas Cooker", category:"Gas Cookers", brand:"Kenstar", price:249, img:"https://via.placeholder.com/250x200"},
+      {name:"Genstar Washing Machine", category:"Washing Machines", brand:"Genstar", price:649, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Microwave", category:"Kitchen Appliances", brand:"Midea", price:129, img:"https://via.placeholder.com/250x200"},
+      {name:"Bruhm Chest Freezer", category:"Refrigerators", brand:"Bruhm", price:499, img:"https://via.placeholder.com/250x200"},
+      {name:"Panasonic Smart TV", category:"Televisions", brand:"Panasonic", price:799, img:"https://via.placeholder.com/250x200"},
+      {name:"Kenstar Blender", category:"Kitchen Appliances", brand:"Kenstar", price:89, img:"https://via.placeholder.com/250x200"},
+      {name:"Midea Split AC", category:"Air Conditioners", brand:"Midea", price:699, img:"https://via.placeholder.com/250x200"}
+    ];
+
+    const productGrid = document.getElementById('productGrid');
+    const pagination = document.getElementById('pagination');
+    const priceRange = document.getElementById('priceRange');
+    const priceValue = document.getElementById('priceValue');
+    let currentPage = 1;
+    const itemsPerPage = 12;
+
+    function getFilteredProducts() {
+      const selectedCategory = document.querySelector('input[name="category"]:checked').value;
+      const selectedBrands = Array.from(document.querySelectorAll('.brand:checked')).map(cb => cb.value);
+      const maxPrice = parseInt(priceRange.value);
+
+      return allProducts.filter(product => {
+        const matchCategory = (selectedCategory === 'all' || product.category === selectedCategory);
+        const matchBrand = (selectedBrands.length === 0 || selectedBrands.includes(product.brand));
+        const matchPrice = product.price <= maxPrice;
+        return matchCategory && matchBrand && matchPrice;
+      });
+    }
+
+    priceRange.addEventListener('input', () => {
+  // Format slider value as Naira
+  priceValue.textContent = `₦${parseInt(priceRange.value).toLocaleString()}`;
+  currentPage = 1;
+  renderProducts();
+});
+
+
+   function renderProducts() {
+  const products = getFilteredProducts();
+  const start = (currentPage - 1) * itemsPerPage;
+  const end = start + itemsPerPage;
+  const paginated = products.slice(start, end);
+
+  productGrid.innerHTML = '';
+  paginated.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'product-card';
+
+    // Format price as Naira with commas
+    const priceFormatted = `₦${p.price.toLocaleString()}`;
+
+    card.innerHTML = `
+      <img src="${p.img}" alt="${p.name}">
+      <h3>${p.name}</h3>
+      <p>${priceFormatted}</p>
+      <button class="add-to-cart">Add to Cart</button>
+      <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+    `;
+    productGrid.appendChild(card);
+  });
+
+  renderPagination(products.length);
+}
+
+   const btn = document.getElementById('mobileMenuBtn');
+    const nav = document.getElementById('mobileNav');
+    btn.addEventListener('click', () => { nav.classList.toggle('hidden'); });
+
+    function renderPagination(totalItems) {
+      const totalPages = Math.ceil(totalItems / itemsPerPage);
+      pagination.innerHTML = '';
+
+      // Prev button
+      const prevBtn = document.createElement('button');
+      prevBtn.textContent = 'Prev';
+      prevBtn.disabled = currentPage === 1;
+      prevBtn.onclick = () => { currentPage--; renderProducts(); };
+      pagination.appendChild(prevBtn);
+
+      // Page numbers
+      for (let i = 1; i <= totalPages; i++) {
+        const pageBtn = document.createElement('button');
+        pageBtn.textContent = i;
+        if (i === currentPage) pageBtn.classList.add('active');
+        pageBtn.onclick = () => { currentPage = i; renderProducts(); };
+        pagination.appendChild(pageBtn);
+      }
+
+      // Next button
+      const nextBtn = document.createElement('button');
+      nextBtn.textContent = 'Next';
+      nextBtn.disabled = currentPage === totalPages;
+      nextBtn.onclick = () => { currentPage++; renderProducts(); };
+      pagination.appendChild(nextBtn);
+    }
+
+    // Event Listeners
+    document.querySelectorAll('input[name="category"]').forEach(radio => radio.addEventListener('change', () => {currentPage=1; renderProducts();}));
+    document.querySelectorAll('.brand').forEach(cb => cb.addEventListener('change', () => {currentPage=1; renderProducts();}));
+    priceRange.addEventListener('input', () => {
+      priceValue.textContent = priceRange.value;
+      currentPage=1;
+      renderProducts();
+    });
+
+    // Init
+    renderProducts();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAMVACCELECTRONICS- contactus</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>body { font-family: 'Montserrat', sans-serif; }</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-100">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-20">
+      
+      <!-- Hamburger for Mobile -->
+      <button id="mobileMenuBtn" class="lg:hidden text-2xl text-blue-900">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="#"><img src="img/ChatGPT Image Aug 27, 2025, 02_56_39 AM.png" alt="logo" class="h-12"></a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav id="mainNav" class="hidden lg:block">
+        <ul class="flex space-x-6 font-medium">
+          <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+          <li class="relative group">
+            <a href="#" class="hover:text-blue-600 flex items-center">Products <i class="fas fa-chevron-down ml-1 text-sm"></i></a>
+            <ul class="absolute hidden group-hover:block bg-white shadow-md rounded mt-2 w-48 z-10">
+              <li><a href="AC.html" class="block px-4 py-2 hover:bg-gray-100">Air Conditioners</a></li>
+              <li><a href="television.html" class="block px-4 py-2 hover:bg-gray-100">Television</a></li>
+              <li><a href="gascooker.html" class="block px-4 py-2 hover:bg-gray-100">Gas Cooker</a></li>
+              <li><a href="Refrigerator.html" class="block px-4 py-2 hover:bg-gray-100">Refrigerators</a></li>
+              <li><a href="washinmachine.html" class="block px-4 py-2 hover:bg-gray-100">Washing Machines</a></li>
+              <li><a href="kitchenappliance.html" class="block px-4 py-2 hover:bg-gray-100">Kitchen Appliances</a></li>
+            </ul>
+          </li>
+          <li><a href="shop.html" class="hover:text-blue-600">Shop</a></li>
+          <li><a href="contactus.html" class="text-blue-600">Contact Us</a></li>
+          <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Icons -->
+      <div class="flex items-center space-x-4">
+        <div class="relative">
+          <input type="text" placeholder="Search..." class="border rounded-full pl-4 pr-10 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-48">
+          <button class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-500"><i class="fas fa-search"></i></button>
+        </div>
+        <a href="#" class="text-xl"><i class="far fa-user"></i></a>
+        <a href="#" class="text-xl"><i class="far fa-heart"></i></a>
+        <a href="#" class="text-xl"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileNav" class="hidden lg:hidden bg-blue-100 text-black">
+      <ul class="flex flex-col space-y-4 p-6 font-medium">
+        <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+        <li><a href="AC.html" class="hover:text-blue-600">Air Conditioners</a></li>
+        <li><a href="television.html" class="hover:text-blue-600">Television</a></li>
+        <li><a href="gascooker.html" class="hover:text-blue-600">Gas Cooker</a></li>
+        <li><a href="Refrigerator.html" class="hover:text-blue-600">Refrigerators</a></li>
+        <li><a href="washinmachine.html" class="hover:text-blue-600">Washing Machines</a></li>
+        <li><a href="kitchenappliance.html" class="hover:text-blue-600">Kitchen Appliances</a></li>
+        <li><a href="shop.html" class="hover:text-blue-600">Shop</a></li>
+        <li><a href="contactus.html" class="text-blue-600">Contact Us</a></li>
+        <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="px-6 py-16 bg-blue-100">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+      <div class="w-full md:w-2/5 py-6 text-center md:text-left">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-blue-900">Contact Us</h1>
+        <p class="mt-4 text-lg text-gray-700">Let's Have A Chat.</p>
+        <p class="mt-4 text-lg text-black">Please do well to send us a message, your opinion matters.</p>
+        <button class="mt-6 bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg shadow">Send A Message</button>
+      </div>
+      <div class="w-full md:w-3/5 mt-8 md:mt-0 flex justify-center">
+        <img src="img copy/luffy-transparent-background(1)-467x534_2e45382d.png" alt="Hero" class="h-64 sm:h-80 md:h-[70vh] w-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+      
+      <!-- Contact Info -->
+      <div>
+        <h2 class="text-2xl font-bold mb-4">We'd Love to Hear From You</h2>
+        <p class="mb-6 text-gray-600">Have questions about our products or need assistance with your order? Our team is here to help.</p>
+        
+        <div class="space-y-4 text-gray-700">
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-map-marker-alt text-blue-600"></i>
+            <span>Lugbe, Abuja, Nigeria</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-phone text-blue-600"></i>
+            <span>(123) 456-7890</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-blue-600"></i>
+            <span>info@luxeliving.com</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-clock text-blue-600"></i>
+            <span>Monday - Friday: 9am - 6pm</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-white shadow p-8 rounded-lg">
+        <form id="contactForm" class="space-y-6">
+          <div>
+            <label for="name" class="block font-semibold mb-1">Name</label>
+            <input type="text" id="name" class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+          </div>
+          <div>
+            <label for="email" class="block font-semibold mb-1">Email</label>
+            <input type="email" id="email" class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+          </div>
+          <div>
+            <label for="subject" class="block font-semibold mb-1">Subject</label>
+            <input type="text" id="subject" class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+          </div>
+          <div>
+            <label for="message" class="block font-semibold mb-1">Message</label>
+            <textarea id="message" rows="4" class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" required></textarea>
+          </div>
+          <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 mt-12 px-6">
+    <div class="max-w-7xl mx-auto py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
+      <div>
+        <h3 class="font-bold text-white mb-3">Products</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Air Conditioners</a></li>
+          <li><a href="#">Refrigerators</a></li>
+          <li><a href="#">Washing Machines</a></li>
+          <li><a href="#">Kitchen Appliances</a></li>
+          <li><a href="#">Small Appliances</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Brands</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Panasonic</a></li>
+          <li><a href="#">Midea</a></li>
+          <li><a href="#">Bruhm</a></li>
+          <li><a href="#">Kenstar</a></li>
+          <li><a href="#">Genstar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Support</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Product Registration</a></li>
+          <li><a href="#">Warranty Information</a></li>
+          <li><a href="#">User Manuals</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">About Us</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#">Our Company</a></li>
+          <li><a href="#">Innovation</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Newsroom</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-white mb-3">Connect With Us</h3>
+        <p class="text-sm mb-3">Follow us on social media for the latest updates.</p>
+        <div class="flex space-x-4 text-xl">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="bg-gray-800 py-4 text-center text-sm">
+      <p>&copy; 2025 JAMVACCELECTRONICS. All Rights Reserved. | 
+        <a href="#" class="hover:underline">Privacy Policy</a> | 
+        <a href="#" class="hover:underline">Terms of Use</a> | 
+        <a href="#" class="hover:underline">Cookie Policy</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-lg w-11/12 md:w-2/3 lg:w-1/2 relative">
+      <div class="flex justify-between items-center border-b px-6 py-4">
+        <h2 class="text-xl font-bold">Your Cart</h2>
+        <button id="closeCartBtn" class="text-gray-500 hover:text-red-600 text-2xl">&times;</button>
+      </div>
+      <div id="cartItems" class="p-6 space-y-4 max-h-96 overflow-y-auto">
+        <p id="emptyCart" class="text-center text-gray-500">Your cart is empty.</p>
+      </div>
+      <div class="border-t px-6 py-4 flex justify-between items-center">
+        <span id="cartTotal" class="font-semibold">Total: ₦0</span>
+        <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    const mobileBtn = document.getElementById("mobileMenuBtn");
+    const mobileNav = document.getElementById("mobileNav");
+
+    mobileBtn.addEventListener("click", () => {
+      mobileNav.classList.toggle("hidden");
+    });
+
+    // Optional: Close mobile menu on link click
+    mobileNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mobileNav.classList.add("hidden"));
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

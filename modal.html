@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireless Bluetooth Speaker - Wat Media</title>
+  <link rel="stylesheet" href="style1.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+  <!-- Main product section -->
+  <main class="container">
+    <section class="product">
+      <!-- Gallery -->
+      <div class="gallery">
+        <div class="main-image">
+          <img id="main-image" src="https://images.unsplash.com/photo-1546868871-7041f2d55e12?auto=format&fit=crop&w=800&q=80" alt="Wireless Bluetooth Speaker">
+        </div>
+        <div class="thumbnails">
+          <img src="https://images.unsplash.com/photo-1546868871-7041f2d55e12?auto=format&fit=crop&w=300&q=80" onclick="changeMainImage(this)">
+          <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=300&q=80" onclick="changeMainImage(this)">
+          <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=300&q=80" onclick="changeMainImage(this)">
+          <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=300&q=80" onclick="changeMainImage(this)">
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="info">
+        <span class="brand">Bruhm</span>
+        <h1>Wireless Bluetooth Speaker</h1>
+        <div class="rating">
+          <span class="stars">★★★★☆</span>
+          <span>(128 reviews)</span>
+          <span class="in-stock">In Stock</span>
+        </div>
+        <div class="price">
+          <span class="current">$129.99</span>
+          <span class="old">$149.99</span>
+          <span class="discount">13% OFF</span>
+        </div>
+
+        <div class="options">
+          <h3>Color</h3>
+          <div class="colors">
+            <button class="black"></button>
+            <button class="blue"></button>
+            <button class="white"></button>
+          </div>
+        </div>
+
+        <div class="quantity">
+          <h3>Quantity</h3>
+          <button onclick="decreaseQuantity()">-</button>
+          <input type="number" id="quantity" value="1" min="1">
+          <button onclick="increaseQuantity()">+</button>
+        </div>
+
+        <div class="actions">
+          <button class="add-cart"><i data-feather="shopping-cart"></i> Add to Cart</button>
+          <button class="wishlist"><i data-feather="heart"></i> Wishlist</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

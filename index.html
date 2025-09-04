@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAMVACCELECTRONICS store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>body { font-family: 'Montserrat', sans-serif; }</style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="bg-blue-100">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-20">
+      <!-- Hamburger -->
+      <button id="mobileMenuBtn" class="lg:hidden text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="#"><img src="img/ChatGPT Image Aug 27, 2025, 02_56_39 AM.png" alt="logo" class="h-12"></a>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav id="mainNav" class="hidden lg:block">
+        <ul class="flex space-x-6 font-medium">
+          <li><a href="index.html" class="text-blue-600">Home</a></li>
+          <li class="relative group">
+            <a href="#" class="hover:text-blue-600 flex items-center">Products <i class="fas fa-chevron-down ml-1 text-sm"></i></a>
+            <ul class="absolute hidden group-hover:block bg-white shadow-md rounded mt-2 w-48 z-10">
+              <li><a href="AC.html" class="block px-4 py-2 hover:bg-gray-100">Air Conditioners</a></li>
+              <li><a href="television.html" class="block px-4 py-2 hover:bg-gray-100">Television</a></li>
+              <li><a href="gascooker.html" class="block px-4 py-2 hover:bg-gray-100">Gas Cooker</a></li>
+              <li><a href="Refrigerator.html" class="block px-4 py-2 hover:bg-gray-100">Refrigerators</a></li>
+              <li><a href="washinmachine.html" class="block px-4 py-2 hover:bg-gray-100">Washing Machines</a></li>
+              <li><a href="kitchenappliance.html" class="block px-4 py-2 hover:bg-gray-100">Kitchen Appliances</a></li>
+            </ul>
+          </li>
+          <li><a href="shop.html" class="hover:text-blue-600">Shop</a></li>
+          <li><a href="contactus.html" class="hover:text-blue-600">Contact Us</a></li>
+          <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Icons -->
+      <div class="flex items-center space-x-4">
+        <div class="relative">
+          <input type="text" placeholder="Search..." class="border rounded-full pl-4 pr-10 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-48">
+          <button class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-500"><i class="fas fa-search"></i></button>
+        </div>
+        <a href="#" class="text-xl"><i class="far fa-user"></i></a>
+        <a href="#" class="text-xl"><i class="far fa-heart"></i></a>
+        <a href="#" class="text-xl"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+     <div id="mobileNav" class="hidden lg:hidden bg-blue-100 text-black">
+      <ul class="flex flex-col space-y-4 p-6 font-medium">
+        <li><a href="index.html" class="text-blue-600">Home</a></li>
+        <li><a href="AC.html" class="hover:text-blue-600">Air Conditioners</a></li>
+        <li><a href="television.html" class="hover:text-blue-600">Television</a></li>
+        <li><a href="gascooker.html" class="hover:text-blue-600">Gas Cooker</a></li>
+        <li><a href="Refrigerator.html" class="hover:text-blue-600">Refrigerators</a></li>
+        <li><a href="washinmachine.html" class="hover:text-blue-600">Washing Machines</a></li>
+        <li><a href="kitchenappliance.html" class="hover:text-blue-600">Kitchen Appliances</a></li>
+        <li><a href="shop.html" class="hover:text-blue-600">Shop</a></li>
+        <li><a href="contactus.html" class="hover:text-blue-600">Contact Us</a></li>
+        <li><a href="aboutus.html" class="hover:text-blue-600">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="bg-blue-100 ">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center px-6 py-16">
+      <div class="w-full md:w-2/5 py-12 text-center md:text-left">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-blue-900">Stay Cool, Stay Comfortable</h1>
+        <p class="mt-4 text-lg text-gray-700">Premium Air Conditioners designed for your lifestyle.</p>
+        <button class="mt-6 bg-blue-700 hover:bg-blue-300 hover:text-black text-white px-6 py-3 rounded-lg shadow">Shop Now</button>
+      </div>
+      <div class="w-full md:w-3/5 mt-8 md:mt-0 flex justify-center">
+        <img src="img copy/allone.png" alt="Hero AC" class="w-full h-auto max-h-[70vh] object-contain">
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section class="py-16">
+    <div class="flex flex-wrap justify-center items-center gap-12 px-6">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Midea_logo.png" alt="Midea" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Panasonic_logo.png" alt="Panasonic" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/LG_logo_%282015%29.svg" alt="LG" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" alt="Samsung" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Whirlpool_logo_2017.svg" alt="Whirlpool" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" alt="Samsung" class="h-12">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Whirlpool_logo_2017.svg" alt="Whirlpool" class="h-12">
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-12 text-center">Explore Categories</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-snowflake text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Air Conditioners</h3>
+          <p class="text-gray-400 text-sm">Powerful cooling for every room.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-tv text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Televisions</h3>
+          <p class="text-gray-400 text-sm">Cinematic viewing at home.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-tv text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Televisions</h3>
+          <p class="text-gray-400 text-sm">Cinematic viewing at home.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-tv text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Televisions</h3>
+          <p class="text-gray-400 text-sm">Cinematic viewing at home.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-tv text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Televisions</h3>
+          <p class="text-gray-400 text-sm">Cinematic viewing at home.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-tv text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Televisions</h3>
+          <p class="text-gray-400 text-sm">Cinematic viewing at home.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-water text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Washing Machines</h3>
+          <p class="text-gray-400 text-sm">Smart laundry solutions.</p></a>
+        </div>
+        <div class="bg-gray-200 rounded-xl p-6 text-center hover:bg-black hover:text-white transition">
+          <a href="#"><i class="fas fa-fire text-4xl text-cyan-400 mb-4"></i>
+          <h3 class="font-semibold text-lg">Gas Cookers</h3>
+          <p class="text-gray-400 text-sm">Efficient cooking for modern homes.</p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Featured Products</h2>
+      <div class="grid gap-8 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <!-- Sample Card -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-lg shadow hover:shadow-lg relative">
+          <button class="absolute top-4 right-4 text-white hover:text-red-500"><i class="far fa-heart"></i></button>
+          <img src="img copy/smartwatch.webp" class="w-full rounded-t-lg" alt="AC Product">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg text-blue-900">Panasonic Inverter AC</h3>
+            <p class="text-gray-600 text-sm mt-1">Energy-efficient cooling with smart features.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-blue-300 font-bold">$499</span>
+              <button class="bg-blue-300 hover:bg-black text-white px-4 py-2 rounded-lg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Duplicate other cards similarly -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-16 bg-white px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">What Our Customers Say</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="bg-blue-50 p-6 rounded-lg shadow text-center">
+          <img src="https://via.placeholder.com/100" class="mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700">"Best AC purchase I’ve ever made. Quiet and effective!"</p>
+          <h4 class="mt-4 font-semibold text-blue-900">John D.</h4>
+        </div>
+        <div class="bg-blue-50 p-6 rounded-lg shadow text-center">
+          <img src="https://via.placeholder.com/100" class="mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700">"Affordable prices and premium quality service."</p>
+          <h4 class="mt-4 font-semibold text-blue-900">Sarah W.</h4>
+        </div>
+        <div class="bg-blue-50 p-6 rounded-lg shadow text-center">
+          <img src="https://via.placeholder.com/100" class="mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700">"Delivery was fast and setup was easy."</p>
+          <h4 class="mt-4 font-semibold text-blue-900">Emeka O.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVERT BANNER -->
+  <section class="relative bg-blue-700 text-white py-16 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <h2 class="text-3xl font-bold mb-6 md:mb-0">Summer Sale: Up to 30% Off Selected ACs</h2>
+      <button class="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100">Shop Sale</button>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="py-16 bg-blue-50 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-blue-900 mb-4">Subscribe to Our Newsletter</h2>
+      <p class="text-gray-700 mb-6">Get the latest deals, news, and product updates directly to your inbox.</p>
+      <div class="flex flex-col sm:flex-row items-center gap-4">
+        <input type="email" placeholder="Enter your email" class="w-full sm:flex-1 px-4 py-3 rounded-lg border border-gray-300">
+        <button class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-900 text-white py-8 px-6">
+    <div class="max-w-7xl mx-auto grid gap-8 md:grid-cols-4">
+      <div>
+        <h3 class="font-bold text-lg mb-4">Products</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-300">Air Conditioners</a></li>
+          <li><a href="#" class="hover:text-blue-300">Refrigerators</a></li>
+          <li><a href="#" class="hover:text-blue-300">Washing Machines</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-4">Brands</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-300">Panasonic</a></li>
+          <li><a href="#" class="hover:text-blue-300">Samsung</a></li>
+          <li><a href="#" class="hover:text-blue-300">Midea</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-4">Support</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-300">Warranty Info</a></li>
+          <li><a href="#" class="hover:text-blue-300">User Manuals</a></li>
+          <li><a href="#" class="hover:text-blue-300">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-4">Connect</h3>
+        <div class="flex space-x-4 text-xl">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-8 text-center text-gray-400">&copy; 2025 LUXAC. All rights reserved.</div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const btn = document.getElementById('mobileMenuBtn');
+    const nav = document.getElementById('mobileNav');
+    btn.addEventListener('click', () => {
+      nav.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
